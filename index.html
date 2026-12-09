@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TOP STORE | توب ستور</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#">TOP <span>STORE</span></a><nav><a href="#products">المنتجات</a><a href="#about">من نحن</a></nav><a class="admin-link" href="admin.html">دخول الإدارة</a></header>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">WELCOME TO TOP STORE</p><h1>اختياراتك<br><span>تبدأ من هنا.</span></h1><p>اكتشف منتجاتنا وتسوق بسهولة وأمان.</p><a class="button" href="#products">تصفح المنتجات</a></div><div class="hero-mark">TOP<br><b>STORE</b><i>✦</i></div></section>
+<main id="products" class="wrap"><div class="section-head"><div><p class="eyebrow">OUR COLLECTION</p><h2>منتجات المتجر</h2></div><span id="product-count" class="muted"></span></div><div id="products-grid" class="grid"><div class="empty">جاري تحميل المنتجات...</div></div></main>
+<section id="about" class="about wrap"><h2>توب ستور</h2><p>متجرنا يقدّم لك تجربة تسوق سهلة. اختر المنتج وأرسل طلبك مباشرة.</p></section>
+<footer>© <span id="year"></span> TOP STORE — جميع الحقوق محفوظة</footer>
+<div id="order-modal" class="modal hidden"><form id="order-form" class="modal-card"><button type="button" id="close-modal" class="close">×</button><p class="eyebrow">NEW ORDER</p><h2>إتمام الطلب</h2><p id="chosen-product" class="muted"></p><input id="customer-name" placeholder="الاسم الكامل" required><input id="customer-phone" placeholder="رقم الجوال" required><textarea id="customer-note" placeholder="ملاحظات إضافية (اختياري)"></textarea><button class="button full" type="submit">إرسال الطلب</button><p id="order-message" class="muted"></p></form></div>
+<script src="config.js"></script><script src="store.js"></script>
+</body></html>
