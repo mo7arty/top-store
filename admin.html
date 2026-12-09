@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إدارة TOP STORE</title><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head>
+<body class="admin-body"><header class="topbar"><a class="brand" href="index.html">TOP <span>STORE</span></a><span class="muted">لوحة الإدارة</span><a class="admin-link" href="index.html">عرض المتجر</a></header>
+<main class="admin-wrap"><section id="login-panel" class="panel login-panel"><p class="eyebrow">SECURE ACCESS</p><h1>تسجيل دخول الإدارة</h1><p class="muted">استخدم بريد وكلمة مرور حساب الإدارة الذي تنشئه في Supabase.</p><form id="login-form"><input id="email" type="email" placeholder="البريد الإلكتروني" required><input id="password" type="password" placeholder="كلمة المرور" required><button class="button full">تسجيل الدخول</button></form><p id="login-message" class="muted"></p></section>
+<section id="dashboard" class="hidden"><div class="section-head"><div><p class="eyebrow">CONTROL CENTER</p><h1>إدارة المتجر</h1></div><button id="logout" class="button secondary">تسجيل الخروج</button></div>
+<div class="stats"><div class="stat"><span>المنتجات</span><b id="stat-products">0</b></div><div class="stat"><span>الطلبات</span><b id="stat-orders">0</b></div></div>
+<div class="panel"><h2>إضافة منتج</h2><form id="product-form" class="form-grid"><input id="p-name" placeholder="اسم المنتج" required><input id="p-price" type="number" min="0" step="0.01" placeholder="السعر بالريال" required><input id="p-image" placeholder="رابط صورة المنتج (اختياري)"><textarea id="p-description" placeholder="وصف المنتج"></textarea><button class="button">إضافة المنتج</button></form><p id="product-message" class="muted"></p></div>
+<div class="panel"><h2>المنتجات الحالية</h2><div id="admin-products" class="admin-list"></div></div>
+<div class="panel"><h2>الطلبات</h2><div id="admin-orders" class="admin-list"></div></div></section></main>
+<script src="config.js"></script><script src="admin.js"></script></body></html>
